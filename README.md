@@ -1,16 +1,44 @@
-## Hi there 👋
+# Real Labs · Amir Mirbagheri
 
-<!--
-**reallabsprojects/reallabsprojects** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Independent product design and engineering.**  
+Bilingual (FA/EN) creative tools and AI agent skills, built around practical problems.
 
-Here are some ideas to get you started:
+[Explore all projects & updates](https://linktr.ee/reallabsprojects) · [Instagram](https://www.instagram.com/reallabsprojects/) · [Telegram](https://t.me/Reallabsprojects)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured projects
+
+| Project | What it does | Current public preview |
+| --- | --- | --- |
+| **[RealSkillFounder](https://github.com/reallabsprojects/real-skill-founder)** | Discover, review and approve AI agent skills before installing them. | [1.0.0 RC9](https://github.com/reallabsprojects/real-skill-founder/releases/tag/v1.0.0-rc.9) · MIT |
+| **[RealArchitect](https://github.com/reallabsprojects/real-architect)** | Turn product ideas into brand systems, design tokens and interactive prototypes. | [0.3.2](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.2) · MIT |
+| **[ShotLoop](https://github.com/reallabsprojects/shotloop)** | Research social video, plan shots and compare creative experiments. | [3.0.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1) · Preview |
+
+### Windows tools
+
+- [RealCreativeX](https://github.com/reallabsprojects/RealCreativeX) — fonts, creative asset organization and color design.
+- [Byte Orbit](https://github.com/reallabsprojects/byte-orbit) — portable desktop widget workspace.
+
+### Experimental showcases
+
+- [Discord Crew](https://github.com/reallabsprojects/discord-crew) — bilingual showcase; the public preview is not a running bot service.
+- [RealVPNX / Falcon](https://github.com/reallabsprojects/RealVPNX) — Windows profile and local-proxy diagnostic preview; full traffic routing has not been independently verified.
+
+## How we ship
+
+We label previews honestly, document what was tested and what remains unverified, link versioned releases and publish SHA-256 checksums for downloadable builds where available. A checksum confirms file integrity; it is not a digital signature. Each repository's own licensing and release notes govern its use.
+
+---
+
+<div dir="rtl" align="right">
+
+## ریل لبز · امیر میرباقری
+
+استودیوی مستقل طراحی و توسعهٔ محصول؛ ساخت ابزارهای خلاقانه و اسکیل‌های هوش مصنوعی با رابط و مستندات فارسی و انگلیسی.
+
+**تمرکز اصلی ما:** کشف و نصب بررسی‌شدهٔ اسکیل‌ها با RealSkillFounder، طراحی محصول و هویت بصری با RealArchitect و برنامه‌ریزی تولید محتوا با ShotLoop.
+
+ابزارهای ویندوزی و پروژه‌های آزمایشی نیز با وضعیت واقعی توسعه، محدودیت‌ها و راهنمای نسخهٔ مخصوص خود معرفی می‌شوند.
+
+[همهٔ لینک‌ها و اخبار ریل لبز](https://linktr.ee/reallabsprojects)
+
+</div>

@@ -16,7 +16,7 @@ Bilingual (FA/EN) creative tools and AI agent skills, built around practical pro
 | --- | --- | --- |
 | **[RealSkillFounder](https://github.com/reallabsprojects/real-skill-founder)** | Discover, review and approve AI agent skills before installing them. | [1.0.0 RC9](https://github.com/reallabsprojects/real-skill-founder/releases/tag/v1.0.0-rc.9) · MIT |
 | **[RealArchitect](https://github.com/reallabsprojects/real-architect)** | Turn product ideas into brand systems, design tokens and interactive prototypes. | [0.3.2](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.2) · MIT |
-| **[ShotLoop](https://github.com/reallabsprojects/shotloop)** | Research social video, plan shots and compare creative experiments. | [3.0.1](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.1) · Preview |
+| **[ShotLoop](https://github.com/reallabsprojects/shotloop)** | Research social video, plan shots and compare creative experiments. | [3.0.2](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.2) · MIT (code and documentation only) |
 
 ### Windows tools
 

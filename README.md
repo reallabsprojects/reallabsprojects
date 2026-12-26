@@ -22,6 +22,7 @@ Bilingual (FA/EN) creative tools and AI agent skills, built around practical pro
 
 - [RealCreativeX](https://github.com/reallabsprojects/RealCreativeX) — fonts, creative asset organization and color design.
 - [Byte Orbit](https://github.com/reallabsprojects/byte-orbit) — portable desktop widget workspace.
+- [BeatSort](https://github.com/reallabsprojects/beatsort) — offline music-library organizer; [RC5 source preview](https://github.com/reallabsprojects/beatsort/releases/tag/v0.5.0-rc.5%2Bsource.1).
 
 ### Experimental showcases
 

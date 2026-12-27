@@ -27,3 +27,5 @@ Each product keeps its own checklist at `RELEASE_CHECKLIST.md` with the audited 
 - [Discord Crew](https://github.com/reallabsprojects/discord-crew/blob/main/RELEASE_CHECKLIST.md)
 - [RealVPNX Falcon](https://github.com/reallabsprojects/RealVPNX/blob/main/RELEASE_CHECKLIST.md)
 - [BeatSort](https://github.com/reallabsprojects/beatsort/blob/main/RELEASE_CHECKLIST.md)
+
+[Expanded standard v2 (95 control IDs and required evidence)](RELEASE_STANDARD_V2.md). Product-specific evidence is tracked in each repository; this central list defines the common gate vocabulary.

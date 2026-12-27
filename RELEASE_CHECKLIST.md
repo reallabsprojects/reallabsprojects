@@ -26,3 +26,4 @@ Each product keeps its own checklist at `RELEASE_CHECKLIST.md` with the audited 
 - [Byte Orbit](https://github.com/reallabsprojects/byte-orbit/blob/main/RELEASE_CHECKLIST.md)
 - [Discord Crew](https://github.com/reallabsprojects/discord-crew/blob/main/RELEASE_CHECKLIST.md)
 - [RealVPNX Falcon](https://github.com/reallabsprojects/RealVPNX/blob/main/RELEASE_CHECKLIST.md)
+- [BeatSort](https://github.com/reallabsprojects/beatsort/blob/main/RELEASE_CHECKLIST.md)

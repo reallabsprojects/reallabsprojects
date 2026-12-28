@@ -1,0 +1,31 @@
+<div dir="rtl" align="right">
+
+# ریل لبز · امیر میرباقری
+
+طراحی و توسعه مستقل محصول؛ ابزارهای خلاقانه و اسکیل‌های عامل برای مسئله‌های عملی، به فارسی و انگلیسی.
+
+[English](README.md) · [همه پروژه‌ها](https://linktr.ee/reallabsprojects) · [چک‌لیست انتشار](RELEASE_CHECKLIST.md)
+
+## از این سه پروژه شروع کن
+
+- [ریل اسکیل فاندر](https://github.com/reallabsprojects/real-skill-founder): تمرین محلی RC10 و بررسی digest را بدون فعال‌کردن میزبان ببین. [بازخورد](https://github.com/reallabsprojects/real-skill-founder/issues)
+- [ریل آرکیتکت](https://github.com/reallabsprojects/real-architect): نمونه آفلاین Fieldnote و تصمیم‌های طراحی را دنبال کن. [بازخورد](https://github.com/reallabsprojects/real-architect/issues)
+- [شات‌لوپ](https://github.com/reallabsprojects/shotloop): آزمایش مصنوعی آفلاین و نتیجه guardrail را بررسی کن؛ سورس RC2 و بستهٔ اسکیل RC1 متفاوت‌اند. [بازخورد](https://github.com/reallabsprojects/shotloop/issues)
+
+این مسیرها برای آشنایی حدود ۶۰ ثانیه‌ای هستند، نه وعده زمان نصب. برای اجرای محلی پیش‌نیازهای مستندشده را از قبل آماده کن.
+
+## ابزارها و نمونه‌های دیگر
+
+- [BeatSort](https://github.com/reallabsprojects/beatsort): نسخهٔ پیش‌انتشار سورس محلی برای سازمان‌دهی صوت؛ نصاب عمومی نیست.
+- [RealCreativeX](https://github.com/reallabsprojects/RealCreativeX): مدیریت فونت، دارایی و پالت؛ بتای پرتابل بدون امضا.
+- [Byte Orbit](https://github.com/reallabsprojects/byte-orbit): محیط ویجت ویندوز؛ پیش‌نمایش پرتابل بدون امضا، جدا از Byte OS.
+- [Falcon](https://github.com/reallabsprojects/RealVPNX): مدیریت پروفایل و عیب‌یابی پراکسی محلی؛ عبور ترافیک سراسری آزموده نشده.
+- [Discord Crew](https://github.com/reallabsprojects/discord-crew): معرفی ایستا و آرشیو؛ سرویس زنده نیست.
+
+## حقوق و بازخورد
+
+هر پیش‌انتشار فقط در محدوده همان نسخه و آزمون معرفی می‌شود. مجوز و حقوق اجزا مطابق اطلاعیه هر محصول است؛ عمومی بودن لزوماً مجوز متن‌باز نیست. چک‌سام جای امضای ناشر را نمی‌گیرد.
+
+در Issue همان پروژه نسخه و محیط و مراحل بازتولید را بنویس؛ مسیر شخصی، داده خصوصی و کلید حساب را حذف کن. برای مسائل امنیتی طبق SECURITY همان مخزن عمل کن.
+
+</div>

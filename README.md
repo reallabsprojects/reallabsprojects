@@ -5,6 +5,9 @@ Bilingual (FA/EN) creative tools and AI agent skills, built around practical pro
 
 [Explore all projects & updates](https://linktr.ee/reallabsprojects) · [Instagram](https://www.instagram.com/reallabsprojects/) · [Telegram](https://t.me/Reallabsprojects) · [Work contact](mailto:reallabsprojects@gmail.com)
 
+[فارسی — راهنمای کامل](README.fa.md)
+
+
 ## Featured projects
 
 | RealSkillFounder | RealArchitect | ShotLoop |
@@ -17,6 +20,15 @@ Bilingual (FA/EN) creative tools and AI agent skills, built around practical pro
 | **[RealSkillFounder](https://github.com/reallabsprojects/real-skill-founder)** | Discover, review and approve AI agent skills before installing them. | [1.0.0 RC10](https://github.com/reallabsprojects/real-skill-founder/releases/tag/v1.0.0-rc.10) · MIT |
 | **[RealArchitect](https://github.com/reallabsprojects/real-architect)** | Turn product ideas into brand systems, design tokens and interactive prototypes. | [0.3.4 RC2](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.4-rc.2) · MIT |
 | **[ShotLoop](https://github.com/reallabsprojects/shotloop)** | Research social video, plan shots and compare creative experiments. | [3.0.3 RC2 (source)](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.2) · [RC1 (skill)](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.1) · MIT (code and documentation only) |
+
+## Start here — about 60 seconds to explore
+
+These are orientation routes, not guaranteed installation times. For local commands, prepare the documented prerequisites first and use an isolated example.
+
+- **RealSkillFounder:** inspect the RC10 disposable local fixture and exact-digest review in the [repository guide](https://github.com/reallabsprojects/real-skill-founder). No candidate executes automatically, and host activation is separate. [Feedback](https://github.com/reallabsprojects/real-skill-founder/issues)
+- **RealArchitect:** open the offline Fieldnote example from the [repository guide](https://github.com/reallabsprojects/real-architect) and inspect the sample design decisions. The local CLI validates a restricted token/SVG subset; it is not an automatic Figma plugin. [Feedback](https://github.com/reallabsprojects/real-architect/issues)
+- **ShotLoop:** use the [offline synthetic experiment](https://github.com/reallabsprojects/shotloop) and read the guardrail result. RC2 is source-only; the downloadable skill remains RC1. [Feedback](https://github.com/reallabsprojects/shotloop/issues)
+
 
 ### Windows tools
 
@@ -36,6 +48,13 @@ We label previews honestly, document what was tested and what remains unverified
 [Release checklist / چک‌لیست انتشار](RELEASE_CHECKLIST.md)
 
 ---
+
+## Feedback
+
+Tell us which exact version, host and step you tried, with expected and actual results. Use each project's issue tracker for reproducible feedback. Remove account tokens, personal paths, private files and other sensitive details. For vulnerabilities, use the repository's SECURITY instructions rather than a public issue.
+
+MIT applies only where the repository and package actually grant it; original artwork, brand and third-party materials may have separate terms. Public access does not itself grant redistribution rights.
+
 
 <div dir="rtl" align="right">
 

@@ -16,6 +16,8 @@
 
 ## ابزارها و نمونه‌های دیگر
 
+- [ClipTrell](https://github.com/reallabsprojects/cliptrell): اسکیل محلی تدوین و زیرنویس فارسی و انگلیسی؛ [پیش‌انتشار سورس RC6](https://github.com/reallabsprojects/cliptrell/releases/tag/v2.0.0-rc.6)، بدون نصاب و با پیش‌نیازهای مستندشده. [بازخورد](https://github.com/reallabsprojects/cliptrell/issues)
+
 - [BeatSort](https://github.com/reallabsprojects/beatsort): نسخهٔ پیش‌انتشار سورس محلی برای سازمان‌دهی صوت؛ نصاب عمومی نیست.
 - [RealCreativeX](https://github.com/reallabsprojects/RealCreativeX): مدیریت فونت، دارایی و پالت؛ بتای پرتابل بدون امضا.
 - [Byte Orbit](https://github.com/reallabsprojects/byte-orbit): محیط ویجت ویندوز؛ پیش‌نمایش پرتابل بدون امضا، جدا از Byte OS.

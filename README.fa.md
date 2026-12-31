@@ -6,11 +6,16 @@
 
 [English](README.md) · [همه پروژه‌ها](https://linktr.ee/reallabsprojects) · [چک‌لیست انتشار](RELEASE_CHECKLIST.md)
 
-## از این سه پروژه شروع کن
+<a href="https://github.com/reallabsprojects/real-commander"><img src="https://reallabsprojects.github.io/real-commander/assets/brand/github-social-preview.png" width="380" alt="هویت بصری اصلی Real Commander"></a>
+
+**تازه: [Real Commander](https://github.com/reallabsprojects/real-commander)** · [سایت فارسی](https://reallabsprojects.github.io/real-commander/fa.html) · [پیش‌انتشار سورس RC2](https://github.com/reallabsprojects/real-commander/releases/tag/v1.0.0-rc.2)
+
+## از این پروژه‌ها شروع کن
 
 - [ریل اسکیل فاندر](https://github.com/reallabsprojects/real-skill-founder): تمرین محلی RC10 و بررسی digest را بدون فعال‌کردن میزبان ببین. [بازخورد](https://github.com/reallabsprojects/real-skill-founder/issues)
 - [ریل آرکیتکت](https://github.com/reallabsprojects/real-architect): نمونه آفلاین Fieldnote و تصمیم‌های طراحی را دنبال کن. [بازخورد](https://github.com/reallabsprojects/real-architect/issues)
 - [شات‌لوپ](https://github.com/reallabsprojects/shotloop): آزمایش مصنوعی آفلاین و نتیجه guardrail را بررسی کن؛ سورس RC2 و بستهٔ اسکیل RC1 متفاوت‌اند. [بازخورد](https://github.com/reallabsprojects/shotloop/issues)
+- [Real Commander](https://github.com/reallabsprojects/real-commander): طراحی گردش کار چندمرحله‌ای عامل‌ها، هماهنگی اسکیل‌های تخصصی، اعتبارسنجی وابستگی‌ها و ثبت شواهد. نمونه آفلاین RC2 بدون اجرای واقعی عامل‌ها قابل بررسی است. [بازخورد](https://github.com/reallabsprojects/real-commander/issues)
 
 این مسیرها برای آشنایی حدود ۶۰ ثانیه‌ای هستند، نه وعده زمان نصب. برای اجرای محلی پیش‌نیازهای مستندشده را از قبل آماده کن.
 

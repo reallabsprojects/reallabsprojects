@@ -14,6 +14,10 @@ Bilingual (FA/EN) creative tools and AI agent skills, built around practical pro
 | :---: | :---: | :---: |
 | <a href="https://github.com/reallabsprojects/real-skill-founder"><img src="assets/feature-cards/real-skill-founder.png" width="255" alt="RealSkillFounder — official symbol, public preview"></a> | <a href="https://github.com/reallabsprojects/real-architect"><img src="assets/feature-cards/real-architect.png" width="255" alt="RealArchitect — official symbol, public preview"></a> | <a href="https://github.com/reallabsprojects/shotloop"><img src="assets/feature-cards/shotloop.png" width="255" alt="ShotLoop — official symbol, public preview"></a> |
 
+<a href="https://github.com/reallabsprojects/real-commander"><img src="https://reallabsprojects.github.io/real-commander/assets/brand/github-social-preview.png" width="380" alt="Real Commander - official Relay Bird identity"></a>
+
+**New: [Real Commander](https://github.com/reallabsprojects/real-commander)** — One intent. Many coordinated skills. [Project site](https://reallabsprojects.github.io/real-commander/) · [Source prerelease RC2](https://github.com/reallabsprojects/real-commander/releases/tag/v1.0.0-rc.2)
+
 
 | Project | What it does | Current public preview |
 | --- | --- | --- |
@@ -21,6 +25,7 @@ Bilingual (FA/EN) creative tools and AI agent skills, built around practical pro
 | **[RealArchitect](https://github.com/reallabsprojects/real-architect)** | Turn product ideas into brand systems, design tokens and interactive prototypes. | [0.3.4 RC2](https://github.com/reallabsprojects/real-architect/releases/tag/v0.3.4-rc.2) · MIT |
 | **[ShotLoop](https://github.com/reallabsprojects/shotloop)** | Research social video, plan shots and compare creative experiments. | [3.0.3 RC2 (source)](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.2) · [RC1 (skill)](https://github.com/reallabsprojects/shotloop/releases/tag/v3.0.3-rc.1) · MIT (code and documentation only) |
 | **[ClipTrell](https://github.com/reallabsprojects/cliptrell)** | Local-first video editing and FA/EN caption workflows. | [2.0.0 RC6 (source)](https://github.com/reallabsprojects/cliptrell/releases/tag/v2.0.0-rc.6) - MIT (code and documentation only) |
+| **[Real Commander](https://github.com/reallabsprojects/real-commander)** | Plan multi-stage agent workflows, route specialist skills, validate dependencies and track evidence. | [1.0.0 RC2 (source)](https://github.com/reallabsprojects/real-commander/releases/tag/v1.0.0-rc.2) - MIT (code and documentation only) |
 
 ## Start here — about 60 seconds to explore
 
@@ -30,6 +35,7 @@ These are orientation routes, not guaranteed installation times. For local comma
 - **RealArchitect:** open the offline Fieldnote example from the [repository guide](https://github.com/reallabsprojects/real-architect) and inspect the sample design decisions. The local CLI validates a restricted token/SVG subset; it is not an automatic Figma plugin. [Feedback](https://github.com/reallabsprojects/real-architect/issues)
 - **ShotLoop:** use the [offline synthetic experiment](https://github.com/reallabsprojects/shotloop) and read the guardrail result. RC2 is source-only; the downloadable skill remains RC1. [Feedback](https://github.com/reallabsprojects/shotloop/issues)
 - **ClipTrell:** review the synthetic bilingual caption demo and [RC6 source preview](https://github.com/reallabsprojects/cliptrell/releases/tag/v2.0.0-rc.6). Local prerequisites are required; ASR quality and host activation remain unverified. [Feedback](https://github.com/reallabsprojects/cliptrell/issues)
+- **Real Commander:** inspect the [offline advisory fixture and guide](https://github.com/reallabsprojects/real-commander). RC2 validates synthetic plans without dispatching workers; host activation is separate. [Project site](https://reallabsprojects.github.io/real-commander/) · [Feedback](https://github.com/reallabsprojects/real-commander/issues)
 
 ### Windows tools
 
